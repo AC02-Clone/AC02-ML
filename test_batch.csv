@@ -1,0 +1,6 @@
+machine_id,air_temperature,process_temperature,rotational_speed,torque,tool_wear,type,extra_column
+M_001,298.1,308.6,1551,42.8,0,M,some_data
+M_002,297.5,312.8,1800,52.0,220,H,other_data
+M_003,298.5,316.0,1900,72.5,150,H,more_data
+M_004,299.8,305.2,1650,45.0,100,M,extra_info
+M_005,300.2,310.5,1400,38.5,50,L,additional
